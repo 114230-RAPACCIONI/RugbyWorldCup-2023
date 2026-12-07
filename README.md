@@ -1,8 +1,5 @@
 # Rugby World Cup 2023 - API de Estadísticas
 
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-24ddc0f5d75046c5622901739e7c5dd533143b0c8e959d652212380cedb1ea36.svg)](https://classroom.github.com/a/qvAhrl0a)
-[![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-7f7980b617ed060a017424585567c406b6ee15c891e84e1186181d67ecf80aa0.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=12263814)
-
 ## 📋 Descripción
 
 API REST desarrollada con Spring Boot que proporciona estadísticas y clasificaciones de los equipos participantes en la Copa del Mundo de Rugby 2023. La aplicación consume datos de una API externa, procesa los resultados de los partidos y calcula las estadísticas de cada pool (grupo) del torneo.
